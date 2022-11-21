@@ -8,5 +8,5 @@ Dado que el objetivo del proyecto es realizar las pruebas de regresión visuales
 ## Instalación de las diferentes versiones de Ghost con Docker
 Para realizar la instalación de las versiones de Ghost con Docker, se comparte el siguiente enlace https://ghost.org/docs/install/docker/ que contiene información de cómo se realiza este proceso.
 Ejecutar los siguientes comandos en la terminal de Docker: 
-  -	Instalación de Ghost 3.42:  docker run -d -e url=http://localhost:3001 -p 3001:2368 --name ghost_3.42 ghost:3.42
+  -	Instalación de Ghost 3.42:  docker run -d -e url=http://localhost:3002 -p 3002:2368 --name ghost_3.42 ghost:3.42
   -	Instalación de Ghost 5.22:  docker run -d -e url=http://localhost:3001 -p 3001:2369 --name ghost_5.22 ghost:5.22
